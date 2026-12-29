@@ -1,0 +1,107 @@
+month,provider,ticker,name,status,rank_start,rank_end,rank_change,price_start_usd,price_end_usd,price_change_pct,market_cap_end_usd
+2026-06,coingecko,BTC,Bitcoin,stayed,1,1,0,60888.0,59218.0,-2.74,1186990419867.0
+2026-06,coingecko,ETH,Ethereum,stayed,2,2,0,1572.09,1581.39,0.59,190806496209.0
+2026-06,coingecko,USDT,Tether,stayed,3,3,0,0.999635,0.998434,-0.12,184702292248.0
+2026-06,coingecko,BNB,BNB,stayed,4,4,0,575.92,549.23,-4.63,74022945128.0
+2026-06,coingecko,USDC,USDC,stayed,5,5,0,0.999733,0.999607,-0.01,73539642808.0
+2026-06,coingecko,XRP,XRP,stayed,6,6,0,1.094,1.043,-4.66,64905085105.0
+2026-06,coingecko,SOL,Solana,stayed,7,7,0,63.45,73.44,15.74,42636479075.0
+2026-06,coingecko,TRX,TRON,stayed,8,8,0,0.320095,0.318472,-0.51,30205727787.0
+2026-06,coingecko,FIGR_HELOC,Figure Heloc,stayed,9,9,0,1.029,1.045,1.55,20181916287.0
+2026-06,coingecko,HYPE,Hyperliquid,stayed,10,10,0,59.62,65.1,9.19,14476087305.0
+2026-06,coingecko,DOGE,Dogecoin,stayed,11,11,0,0.081349,0.072217,-11.23,11182150885.0
+2026-06,coingecko,RAIN,Rain,stayed,14,12,2,0.01300134,0.01582337,21.71,10474513669.0
+2026-06,coingecko,USDS,USDS,stayed,12,13,-1,0.99971,0.99945,-0.03,10024579556.0
+2026-06,coingecko,LEO,LEO Token,stayed,13,14,-1,9.62,9.52,-1.04,8761572166.0
+2026-06,coingecko,ZEC,Zcash,stayed,16,15,1,377.01,396.71,5.23,6660330458.0
+2026-06,coingecko,XLM,Stellar,stayed,15,16,-1,0.19665,0.179334,-8.81,6088101302.0
+2026-06,coingecko,XMR,Monero,stayed,19,17,2,305.49,309.06,1.17,5803747549.0
+2026-06,coingecko,WBT,WhiteBIT Coin,stayed,21,18,3,43.52,47.08,8.18,5563855728.0
+2026-06,coingecko,CC,Canton,stayed,18,19,-1,0.149739,0.140054,-6.47,5452565593.0
+2026-06,coingecko,LINK,Chainlink,stayed,20,20,0,7.34,7.25,-1.23,5424995877.0
+2026-06,coingecko,ADA,Cardano,stayed,17,21,-4,0.155371,0.144177,-7.2,5370421339.0
+2026-06,coingecko,USD1,USD1,stayed,22,22,0,0.999373,0.998968,-0.04,4652203487.0
+2026-06,coingecko,DAI,Dai,stayed,25,23,2,0.999598,0.999738,0.01,4642846077.0
+2026-06,coingecko,USDE,Ethena USDe,stayed,23,24,-1,0.999604,0.997924,-0.17,4446617961.0
+2026-06,coingecko,LAB,LAB,stayed,30,25,5,9.46,14.09,48.94,4404107735.0
+2026-06,coingecko,GRAM,Gram (prev. Toncoin),stayed,26,26,0,1.5,1.6,6.67,4318580850.0
+2026-06,coingecko,BCH,Bitcoin Cash,stayed,24,27,-3,212.56,199.52,-6.13,3999279419.0
+2026-06,coingecko,LTC,Litecoin,stayed,29,28,1,43.2,42.39,-1.88,3277124699.0
+2026-06,coingecko,USYC,Circle USYC,stayed,33,29,4,1.13,1.13,0.0,3105553320.0
+2026-06,coingecko,HBAR,Hedera,stayed,28,30,-2,0.079644,0.070494,-11.49,3064645302.0
+2026-06,coingecko,USDG,Global Dollar,stayed,39,31,8,1.0,0.999596,-0.04,2976259905.0
+2026-06,coingecko,AVAX,Avalanche,stayed,31,32,-1,6.64,6.61,-0.45,2851582064.0
+2026-06,coingecko,SUI,Sui,stayed,34,33,1,0.696944,0.690801,-0.88,2782426795.0
+2026-06,coingecko,PYUSD,PayPal USD,stayed,32,34,-2,0.999721,0.99965,-0.01,2703165689.0
+2026-06,coingecko,SHIB,Shiba Inu,stayed,35,35,0,4.54e-06,4.23e-06,-6.83,2488958331.0
+2026-06,coingecko,CRO,Cronos,stayed,37,36,1,0.057291,0.053581,-6.48,2467199521.0
+2026-06,coingecko,XAUT,Tether Gold,stayed,36,37,-1,4302.66,4005.42,-6.91,2454783238.0
+2026-06,coingecko,NEAR,NEAR Protocol,stayed,38,38,0,1.97,1.84,-6.6,2396131086.0
+2026-06,coingecko,BUIDL,BlackRock USD Institutional Digital Liquidity Fund,stayed,40,39,1,1.0,1.0,0.0,2248521674.0
+2026-06,coingecko,USDY,Ondo US Dollar Yield,stayed,41,40,1,1.16,1.13,-2.59,2153256168.0
+2026-06,coingecko,TAO,Bittensor,stayed,43,41,2,193.21,204.02,5.59,1957877791.0
+2026-06,coingecko,WLFI,World Liberty Financial,stayed,44,42,2,0.055485,0.059081,6.48,1876479077.0
+2026-06,coingecko,PAXG,PAX Gold,stayed,42,43,-1,4319.69,4007.83,-7.22,1812218476.0
+2026-06,coingecko,UNI,Uniswap,stayed,52,44,8,2.43,2.82,16.05,1753963536.0
+2026-06,coingecko,OKB,OKB,stayed,53,45,8,70.39,80.67,14.6,1692758529.0
+2026-06,coingecko,ASTER,Aster,stayed,50,46,4,0.619312,0.618738,-0.09,1658363446.0
+2026-06,coingecko,RLUSD,Ripple USD,stayed,46,47,-1,0.999682,0.999945,0.03,1564050745.0
+2026-06,coingecko,ONDO,Ondo,stayed,47,48,-1,0.331306,0.311241,-6.06,1515240474.0
+2026-06,coingecko,HTX,HTX DAO,stayed,51,49,2,1.74e-06,1.66e-06,-4.6,1504409413.0
+2026-06,coingecko,WLD,Worldcoin,stayed,48,50,-2,0.451946,0.412817,-8.66,1443632673.0
+2026-06,coingecko,USDF,Falcon USD,stayed,54,51,3,0.996128,0.99498,-0.12,1419119093.0
+2026-06,coingecko,MNT,Mantle,stayed,45,52,-7,0.520007,0.427093,-17.87,1410524098.0
+2026-06,coingecko,USDD,USDD,stayed,55,53,2,0.999771,0.998673,-0.11,1377805799.0
+2026-06,coingecko,DOT,Polkadot,stayed,49,54,-5,0.941933,0.812341,-13.76,1373247210.0
+2026-06,coingecko,AAVE,Aave,stayed,71,55,16,60.53,89.64,48.09,1360007601.0
+2026-06,coingecko,BFUSD,BFUSD,stayed,58,56,2,0.999037,0.997808,-0.12,1317084286.0
+2026-06,coingecko,SKY,Sky,stayed,56,57,-1,0.058018,0.053582,-7.65,1249278905.0
+2026-06,coingecko,PI,Pi Network,stayed,57,58,-1,0.123469,0.113571,-8.02,1235684574.0
+2026-06,coingecko,MORPHO,Morpho,stayed,63,59,4,1.65,1.89,14.55,1226166305.0
+2026-06,coingecko,ICP,Internet Computer,stayed,60,60,0,2.26,2.14,-5.31,1184476113.0
+2026-06,coingecko,BGB,Bitget Token,stayed,59,61,-2,1.83,1.62,-11.48,1135016743.0
+2026-06,coingecko,ETC,Ethereum Classic,stayed,64,62,2,6.77,6.97,2.95,1091534983.0
+2026-06,coingecko,DEXE,DeXe,stayed,72,63,9,19.75,22.96,16.25,1073455982.0
+2026-06,coingecko,U,United Stables,stayed,66,64,2,0.999996,0.999508,-0.05,1018057446.0
+2026-06,coingecko,PEPE,Pepe,stayed,61,65,-4,2.68e-06,2.33e-06,-13.06,979470463.0
+2026-06,coingecko,BCAP,Blockchain Capital,stayed,68,66,2,107.06,106.97,-0.08,974722514.0
+2026-06,coingecko,QNT,Quant,stayed,70,67,3,65.08,65.76,1.04,956276765.0
+2026-06,coingecko,EUTBL,Spiko EU T-Bills Money Market Fund,stayed,67,68,-1,1.21,1.2,-0.83,940562794.0
+2026-06,coingecko,STABLE,​​Stable,stayed,83,69,14,0.03082174,0.03886343,26.09,934443463.0
+2026-06,coingecko,KCS,KuCoin,stayed,79,70,9,6.13,6.93,13.05,932710443.0
+2026-06,coingecko,M,MemeCore,stayed,27,71,-44,2.81,0.696203,-75.22,917976029.0
+2026-06,coingecko,USTB,Invesco Short Duration US Government Securities Fund,stayed,69,72,-3,11.1,11.13,0.27,871702032.0
+2026-06,coingecko,JTRSY,Janus Henderson Anemoy Treasury Fund,stayed,74,73,1,1.11,1.11,0.0,870186814.0
+2026-06,coingecko,KAS,Kaspa,stayed,78,75,3,0.03043652,0.03050715,0.23,838718928.0
+2026-06,coingecko,BEAT,Audiera,stayed,98,76,22,1.77,2.81,58.76,808617726.0
+2026-06,coingecko,RENDER,Render,stayed,75,77,-2,1.64,1.53,-6.71,791221948.0
+2026-06,coingecko,ATOM,Cosmos Hub,stayed,76,78,-2,1.64,1.51,-7.93,781565162.0
+2026-06,coingecko,ALGO,Algorand,stayed,80,79,1,0.092632,0.085371,-7.84,763216818.0
+2026-06,coingecko,POL,POL (ex-MATIC),stayed,81,80,1,0.076276,0.069774,-8.52,744403610.0
+2026-06,coingecko,USDTB,USDtb,stayed,65,81,-16,0.999711,0.999718,0.0,735896892.0
+2026-06,coingecko,JST,JUST,stayed,85,82,3,0.081292,0.085322,4.96,728825603.0
+2026-06,coingecko,NEXO,NEXO,stayed,82,83,-1,0.739248,0.700746,-5.21,700717256.0
+2026-06,coingecko,GT,Gate,stayed,86,84,2,6.2,6.53,5.32,695780331.0
+2026-06,coingecko,BDX,Beldex,stayed,87,85,2,0.078978,0.08961,13.46,693390981.0
+2026-06,coingecko,币安人生,币安人生 (BinanceLife),stayed,84,86,-2,0.689808,0.690549,0.11,691755546.0
+2026-06,coingecko,JUP,Jupiter,stayed,96,89,7,0.155757,0.203571,30.7,675823641.0
+2026-06,coingecko,ENA,Ethena,stayed,73,90,-17,0.093126,0.072637,-22.0,675069985.0
+2026-06,coingecko,VVV,Venice Token,stayed,77,92,-15,17.97,13.23,-26.38,623033003.0
+2026-06,coingecko,GHO,GHO,stayed,89,94,-5,0.998924,0.997925,-0.1,597757579.0
+2026-06,coingecko,FIL,Filecoin,stayed,90,96,-6,0.724046,0.722241,-0.25,572319031.0
+2026-06,coingecko,FLR,Flare,stayed,91,97,-6,0.00669417,0.00649711,-2.94,562866921.0
+2026-06,coingecko,YLDS,YLDS,stayed,94,98,-4,0.999689,0.999651,-0.0,559616819.0
+2026-06,coingecko,XDC,XDC Network,stayed,88,99,-11,0.02934443,0.02774899,-5.44,553502791.0
+2026-06,coingecko,USD0,Usual USD,stayed,92,100,-8,0.998601,0.998428,-0.02,552668140.0
+2026-06,coingecko,USDGO,USDGO,entered,,74,,,,,859183674.0
+2026-06,coingecko,ADI,ADI,entered,,87,,,,,691111601.0
+2026-06,coingecko,JAAA,Janus Henderson Anemoy AAA CLO Fund,entered,,88,,,,,681827464.0
+2026-06,coingecko,VELVET,Velvet,entered,,91,,,,,665652446.0
+2026-06,coingecko,EURSAFO,Spiko Amundi Overnight Swap Fund (EUR),entered,,93,,,,,618980877.0
+2026-06,coingecko,PUMP,Pump.fun,entered,,95,,,,,591593150.0
+2026-06,coingecko,H,Humanity,exited,62,,,,,,
+2026-06,coingecko,APT,Aptos,exited,93,,,,,,
+2026-06,coingecko,SIREN,Siren,exited,95,,,,,,
+2026-06,coingecko,A7A5,A7A5,exited,97,,,,,,
+2026-06,coingecko,NIGHT,Midnight,exited,99,,,,,,
+2026-06,coingecko,INJ,Injective,exited,100,,,,,,
