@@ -30,7 +30,7 @@ table above is updated by hand; the `data/` folder is always current.
 | `status` | `stayed` (in the top 100 at both ends of the month), `entered`, or `exited` |
 | `rank_start`, `rank_end` | Rank on the first and last snapshot of the month; empty when the token was outside the top 100 |
 | `rank_change` | Places gained (positive) or lost (negative); empty for `entered` and `exited` |
-| `price_start_usd`, `price_end_usd` | Price on the first and last snapshot |
+| `price_start_usd`, `price_end_usd` | Price on the first and last snapshot; empty for `entered` and `exited` |
 | `price_change_pct` | Price change over the month, in percent |
 | `market_cap_end_usd` | Market cap on the last snapshot |
 
